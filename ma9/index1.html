@@ -1,0 +1,2306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="MANI AEROSPACE - Developing 5th and 6th generation fighter jets and advanced rocket engines. Man And Nature Innovation.">
+    <meta name="keywords" content="fighter jets, rocket engines, aerospace, propulsion, innovation">
+    <meta name="author" content="Nangireddy Manikanta, Bonam Chaitanya">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="MANI AEROSPACE">
+    <meta property="og:description" content="Advanced Aerospace Innovation - Fighter Jets & Rocket Engines">
+    <meta property="og:type" content="website">
+    
+    <title>MANI AEROSPACE - Next Generation Fighter Jets & Rocket Engines</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        /* ===== MOBILE FIRST APPROACH ===== */
+        @media (max-width: 480px) {
+            html {
+                font-size: 14px;
+            }
+        }
+
+        /* ===== NEW THEME: Teal + Purple + Gradient ===== */
+        body {
+            font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 25%, #1a1f3a 50%, #2d1b4e 75%, #1a0a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        h1 { font-size: 2.5rem; font-weight: 900; letter-spacing: 3px; color: #06b6d4; }
+        h2 { font-size: 2rem; font-weight: 800; letter-spacing: 2px; color: #06b6d4; }
+        h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: 1px; color: #a78bfa; }
+        h4 { font-size: 1.3rem; font-weight: 600; color: #06b6d4; }
+        h5 { font-size: 1.1rem; font-weight: 600; color: #a78bfa; }
+        h6 { font-size: 1rem; font-weight: 500; }
+
+        p { margin-bottom: 12px; line-height: 1.8; }
+        a { color: #06b6d4; text-decoration: none; transition: all 0.3s; }
+        a:hover { color: #a78bfa; text-shadow: 0 0 10px rgba(167, 139, 250, 0.7); }
+
+        strong { color: #06b6d4; font-weight: 700; }
+        em { color: #b0e0ff; font-style: italic; }
+        small { font-size: 0.85rem; color: #a0d0ff; }
+        mark { background: rgba(6, 182, 212, 0.2); padding: 2px 6px; border-radius: 3px; }
+        code { background: rgba(6, 182, 212, 0.1); padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; color: #06b6d4; }
+        pre { background: rgba(0, 0, 0, 0.4); padding: 15px; border-radius: 8px; overflow-x: auto; border-left: 4px solid #06b6d4; }
+
+        /* ===== HIDE/SHOW PAGES ===== */
+        .page { display: none; }
+        .page.active { display: block; }
+
+        /* ===== LOGIN PAGE ===== */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #2d1b4e 100%);
+            padding: 20px;
+        }
+
+        .login-box {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(45, 27, 78, 0.95) 100%);
+            border: 2px solid #06b6d4;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(6, 182, 212, 0.2), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 450px;
+            animation: slideIn 0.6s ease-in;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .login-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(6, 182, 212, 0.6);
+        }
+
+        .login-header p {
+            color: #a78bfa;
+            font-size: 1.1rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #06b6d4;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #06b6d4;
+            border-radius: 6px;
+            background: rgba(42, 20, 80, 0.7);
+            color: #ffffff;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.7);
+            border-color: #a78bfa;
+            background: rgba(42, 20, 80, 0.9);
+        }
+
+        .form-group input::placeholder {
+            color: #7a8fa6;
+        }
+
+        .remember-forgot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .remember-forgot label {
+            display: flex;
+            align-items: center;
+            color: #a78bfa;
+            margin: 0;
+        }
+
+        .remember-forgot input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+            accent-color: #06b6d4;
+        }
+
+        .remember-forgot a {
+            color: #06b6d4;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+            color: #0f172a;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4);
+        }
+
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.6);
+            background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+        }
+
+        .signup-link {
+            text-align: center;
+            margin-top: 25px;
+            color: #a78bfa;
+        }
+
+        .signup-link a {
+            color: #06b6d4;
+            font-weight: bold;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== ADMIN DASHBOARD ===== */
+        .admin-container {
+            display: flex;
+            min-height: 100vh;
+            flex-direction: row;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(180deg, #0f172a 0%, #1a1f3a 100%);
+            border-right: 2px solid #06b6d4;
+            padding: 20px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            box-shadow: 4px 0 15px rgba(6, 182, 212, 0.2);
+            z-index: 100;
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #06b6d4;
+        }
+
+        .sidebar-header h3 {
+            color: #06b6d4;
+            font-size: 1.3rem;
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+        }
+
+        .sidebar-menu {
+            list-style: none;
+        }
+
+        .sidebar-menu li {
+            margin: 10px 0;
+        }
+
+        .sidebar-menu a {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            color: #a78bfa;
+            border-radius: 6px;
+            transition: all 0.3s;
+            gap: 12px;
+            word-break: break-word;
+        }
+
+        .sidebar-menu a:hover,
+        .sidebar-menu a.active {
+            background: rgba(6, 182, 212, 0.15);
+            color: #06b6d4;
+            border-left: 3px solid #06b6d4;
+            padding-left: 12px;
+        }
+
+        .sidebar-menu i {
+            width: 20px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .logout-btn {
+            margin-top: 30px;
+            padding: 12px 15px;
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .logout-btn:hover {
+            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .admin-content {
+            margin-left: 250px;
+            flex: 1;
+            padding: 30px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #1a1f3a 100%);
+            overflow-y: auto;
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #06b6d4;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .admin-header h1 {
+            color: #06b6d4;
+            text-shadow: 0 0 15px rgba(6, 182, 212, 0.5);
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: #a78bfa;
+        }
+
+        .user-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #06b6d4, #a78bfa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #0f172a;
+            flex-shrink: 0;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .dashboard-card {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(45, 27, 78, 0.8) 100%);
+            border: 2px solid #06b6d4;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.1);
+            transition: all 0.3s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(6, 182, 212, 0.2);
+            border-color: #a78bfa;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: #06b6d4;
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            color: #06b6d4;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .card-value {
+            font-size: 2rem;
+            color: #a78bfa;
+            font-weight: bold;
+        }
+
+        .card-subtitle {
+            color: #a0a0b0;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        .content-section {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(45, 27, 78, 0.8) 100%);
+            border: 2px solid #06b6d4;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.1);
+            overflow-x: auto;
+        }
+
+        .content-section h2 {
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.4);
+        }
+
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .stats-table thead {
+            background: rgba(6, 182, 212, 0.15);
+            border-bottom: 2px solid #06b6d4;
+        }
+
+        .stats-table th {
+            padding: 15px;
+            text-align: left;
+            color: #06b6d4;
+            font-weight: bold;
+        }
+
+        .stats-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid rgba(6, 182, 212, 0.1);
+            color: #d0e8ff;
+        }
+
+        .stats-table tbody tr:hover {
+            background: rgba(6, 182, 212, 0.08);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .status-active {
+            background: rgba(34, 197, 94, 0.2);
+            color: #22c55e;
+            border: 1px solid #22c55e;
+        }
+
+        .status-inactive {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+            border: 1px solid #ef4444;
+        }
+
+        .status-pending {
+            background: rgba(202, 138, 4, 0.2);
+            color: #ca8a04;
+            border: 1px solid #ca8a04;
+        }
+
+        /* ===== HEADER/NAV (PUBLIC SITE) ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(to right, #0f172a 0%, #1e293b 100%);
+            border-bottom: 3px solid #06b6d4;
+            box-shadow: 0 4px 20px rgba(6, 182, 212, 0.2);
+            padding: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            min-width: 200px;
+        }
+
+        .logo-img {
+            height: 70px;
+            width: auto;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.4));
+        }
+
+        .logo-img:hover {
+            transform: scale(1.08) rotate(5deg);
+            filter: drop-shadow(0 0 25px rgba(6, 182, 212, 0.8));
+        }
+
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #06b6d4;
+            text-shadow: 0 0 20px rgba(6, 182, 212, 0.6), 0 0 40px rgba(167, 139, 250, 0.3);
+            line-height: 1.2;
+        }
+
+        .logo-text small {
+            display: block;
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+            margin-top: 4px;
+            color: #a78bfa;
+        }
+
+        .search-container {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .search-box {
+            width: 100%;
+            max-width: 100%;
+            padding: 10px 15px;
+            font-size: 0.95rem;
+            border: 2px solid #06b6d4;
+            border-radius: 8px;
+            background: rgba(42, 20, 80, 0.7);
+            color: #ffffff;
+            outline: none;
+            transition: all 0.3s;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.3), 0 0 10px rgba(6, 182, 212, 0.2);
+        }
+
+        .search-box:focus {
+            box-shadow: 0 0 20px rgba(6, 182, 212, 0.7), inset 0 2px 10px rgba(0, 0, 0, 0.3);
+            border-color: #a78bfa;
+        }
+
+        .search-box::placeholder {
+            color: #a0a0a0;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-btn {
+            padding: 10px 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+            color: #0f172a;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4);
+            white-space: nowrap;
+        }
+
+        .nav-btn:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.6);
+            background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        .nav-btn.admin-link {
+            background: linear-gradient(135deg, #a78bfa 0%, #c084fc 100%);
+            color: #0f172a;
+        }
+
+        .step-indicator {
+            color: #06b6d4;
+            font-weight: bold;
+            font-size: 0.85rem;
+            min-width: 50px;
+            text-align: center;
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px 15px;
+            min-height: calc(100vh - 200px);
+            gap: 20px;
+        }
+
+        article {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(45, 27, 78, 0.95) 100%);
+            border: 3px solid #06b6d4;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(6, 182, 212, 0.15), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            width: 100%;
+            max-width: 380px;
+            min-height: 240px;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.4s;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        article:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 40px rgba(6, 182, 212, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+            border-color: #a78bfa;
+        }
+
+        article header {
+            position: static;
+            background: none;
+            border: none;
+            box-shadow: none;
+            padding: 0;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #06b6d4;
+            padding-bottom: 10px;
+        }
+
+        article h2 {
+            font-size: 1.5rem;
+            color: #06b6d4;
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+            margin: 0;
+        }
+
+        article section {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #d0e8ff;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== LISTS ===== */
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 10px 0;
+            padding-left: 10px;
+            list-style-position: inside;
+        }
+
+        ul li:before {
+            content: "★ ";
+            color: #06b6d4;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        dl {
+            margin: 15px 0;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #06b6d4;
+            margin-top: 10px;
+        }
+
+        dd {
+            margin-left: 20px;
+            margin-bottom: 8px;
+            color: #d0e8ff;
+        }
+
+        /* ===== TABLES ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: linear-gradient(to right, rgba(6, 182, 212, 0.2), rgba(167, 139, 250, 0.2));
+            border-bottom: 2px solid #06b6d4;
+        }
+
+        th {
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            color: #06b6d4;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+            color: #d0e8ff;
+        }
+
+        tbody tr:hover {
+            background: rgba(6, 182, 212, 0.1);
+        }
+
+        /* ===== FORMS ===== */
+        form {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 8px;
+            border: 2px solid #06b6d4;
+            margin: 20px 0;
+        }
+
+        fieldset {
+            border: 1px solid #06b6d4;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        legend {
+            color: #06b6d4;
+            font-weight: bold;
+            padding: 0 10px;
+            font-size: 1.1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #06b6d4;
+            font-weight: 600;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 2px solid #06b6d4;
+            border-radius: 6px;
+            background: rgba(42, 20, 80, 0.7);
+            color: #ffffff;
+            font-family: inherit;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.7);
+            border-color: #a78bfa;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        button, input[type="submit"], input[type="button"] {
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+            color: #0f172a;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4);
+            width: 100%;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(6, 182, 212, 0.6);
+        }
+
+        /* ===== BADGES & TAGS ===== */
+        .badge {
+            display: inline-block;
+            background: rgba(6, 182, 212, 0.15);
+            border: 2px solid #06b6d4;
+            color: #06b6d4;
+            padding: 6px 12px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            margin: 4px;
+            font-weight: 600;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(167, 139, 250, 0.15);
+            color: #a78bfa;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin: 3px;
+            border: 1px solid #a78bfa;
+        }
+
+        /* ===== BLOCKQUOTE & QUOTE ===== */
+        blockquote {
+            border-left: 4px solid #06b6d4;
+            padding-left: 20px;
+            margin: 20px 0;
+            font-style: italic;
+            color: #b0d4ff;
+        }
+
+        cite {
+            color: #06b6d4;
+            font-weight: bold;
+        }
+
+        /* ===== BOXES & CONTAINERS ===== */
+        .info-box {
+            background: rgba(6, 182, 212, 0.08);
+            border-left: 4px solid #06b6d4;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .warning-box {
+            background: rgba(167, 139, 250, 0.08);
+            border-left: 4px solid #a78bfa;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .success-box {
+            background: rgba(34, 197, 94, 0.08);
+            border-left: 4px solid #22c55e;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(to right, #0f172a 0%, #1e293b 100%);
+            border-top: 3px solid #06b6d4;
+            padding: 30px 15px;
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        footer section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        footer h3 {
+            color: #06b6d4;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+        }
+
+        footer a {
+            margin-bottom: 8px;
+            color: #b0e0ff;
+        }
+
+        footer a:hover {
+            color: #06b6d4;
+        }
+
+        .footer-bottom {
+            grid-column: 1 / -1;
+            text-align: center;
+            border-top: 1px solid #06b6d4;
+            padding-top: 20px;
+            color: #b0d4ff;
+        }
+
+        /* ===== ADDRESS ===== */
+        address {
+            font-style: italic;
+            color: #b0d4ff;
+            margin: 15px 0;
+            line-height: 1.8;
+        }
+
+        /* ===== FIGURE ===== */
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        figcaption {
+            color: #b0d4ff;
+            font-size: 0.95rem;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* ===== DIALOG/DETAILS ===== */
+        details {
+            background: rgba(6, 182, 212, 0.05);
+            border: 1px solid #06b6d4;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+            cursor: pointer;
+        }
+
+        summary {
+            color: #06b6d4;
+            font-weight: bold;
+            margin-bottom: 10px;
+            user-select: none;
+        }
+
+        details[open] summary {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #06b6d4;
+            padding-bottom: 10px;
+        }
+
+        /* ===== PROGRESS & METER ===== */
+        progress {
+            width: 100%;
+            height: 20px;
+            border-radius: 10px;
+            border: 2px solid #06b6d4;
+            background: rgba(0, 0, 0, 0.2);
+            margin: 15px 0;
+        }
+
+        progress::-webkit-progress-bar {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        progress::-webkit-progress-value {
+            background: linear-gradient(90deg, #06b6d4, #a78bfa);
+            border-radius: 10px;
+        }
+
+        meter {
+            width: 100%;
+            height: 20px;
+            margin: 15px 0;
+        }
+
+        /* ===== NO RESULTS ===== */
+        .no-results {
+            color: #ff6b9d;
+            font-size: 1.3rem;
+            text-align: center;
+            width: 100%;
+            margin-top: 50px;
+        }
+
+        /* ===== TEAM MEMBER CARD ===== */
+        .member-card {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(45, 27, 78, 0.8) 100%);
+            border: 2px solid #06b6d4;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            margin: 15px 0;
+            transition: all 0.3s;
+        }
+
+        .member-card:hover {
+            transform: translateY(-5px);
+            border-color: #a78bfa;
+            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.2);
+        }
+
+        .member-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            border: 3px solid #06b6d4;
+        }
+
+        .member-name {
+            color: #06b6d4;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .member-role {
+            color: #a78bfa;
+            font-size: 0.95rem;
+            margin-bottom: 5px;
+        }
+
+        .member-info {
+            color: #d0e8ff;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 200px;
+            }
+
+            .admin-content {
+                margin-left: 200px;
+                padding: 20px;
+            }
+
+            nav {
+                padding: 12px 15px;
+            }
+
+            .logo-img {
+                height: 60px;
+            }
+
+            article {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.5rem; }
+            h3 { font-size: 1.3rem; }
+
+            .sidebar {
+                position: fixed;
+                width: 100%;
+                height: auto;
+                left: 0;
+                top: 0;
+                z-index: 999;
+                border-right: none;
+                border-bottom: 2px solid #06b6d4;
+                padding: 15px;
+                display: none;
+            }
+
+            .sidebar.active {
+                display: block;
+            }
+
+            .admin-container {
+                flex-direction: column;
+            }
+
+            .admin-content {
+                margin-left: 0;
+                padding: 15px;
+            }
+
+            .admin-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .admin-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .user-info {
+                width: 100%;
+                justify-content: flex-start;
+            }
+
+            nav {
+                padding: 10px 12px;
+                gap: 8px;
+            }
+
+            .logo-container {
+                flex: 1;
+                min-width: 100%;
+                justify-content: center;
+                order: -1;
+            }
+
+            .logo-img {
+                height: 50px;
+            }
+
+            .logo-text {
+                font-size: 1.3rem;
+            }
+
+            .logo-text small {
+                font-size: 0.6rem;
+            }
+
+            .search-box {
+                max-width: 100%;
+                font-size: 0.9rem;
+                padding: 8px 12px;
+            }
+
+            .nav-controls {
+                width: 100%;
+                justify-content: center;
+                gap: 8px;
+            }
+
+            .nav-btn {
+                padding: 8px 12px;
+                font-size: 0.85rem;
+            }
+
+            .step-indicator {
+                font-size: 0.8rem;
+            }
+
+            article {
+                width: 90%;
+                margin: 10px auto;
+                padding: 20px;
+            }
+
+            article h2 {
+                font-size: 1.3rem;
+            }
+
+            article section {
+                font-size: 0.95rem;
+            }
+
+            main {
+                padding: 15px 10px;
+            }
+
+            footer {
+                grid-template-columns: 1fr;
+                padding: 20px 15px;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .dashboard-card {
+                padding: 20px;
+            }
+
+            .stats-table {
+                font-size: 0.9rem;
+            }
+
+            .stats-table th,
+            .stats-table td {
+                padding: 10px;
+            }
+
+            .member-card {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            html {
+                font-size: 14px;
+            }
+
+            h1 { font-size: 1.5rem; }
+            h2 { font-size: 1.2rem; }
+            h3 { font-size: 1rem; }
+
+            .login-box {
+                padding: 20px;
+            }
+
+            .login-header h1 {
+                font-size: 2rem;
+            }
+
+            nav {
+                padding: 8px 10px;
+                gap: 5px;
+            }
+
+            .logo-img {
+                height: 45px;
+            }
+
+            .logo-text {
+                font-size: 1.1rem;
+            }
+
+            .search-box {
+                padding: 8px 10px;
+                font-size: 0.85rem;
+            }
+
+            .nav-btn {
+                padding: 6px 10px;
+                font-size: 0.75rem;
+            }
+
+            .step-indicator {
+                font-size: 0.7rem;
+                min-width: 40px;
+            }
+
+            article {
+                width: 95%;
+                padding: 15px;
+            }
+
+            article h2 {
+                font-size: 1.2rem;
+            }
+
+            article section {
+                font-size: 0.9rem;
+            }
+
+            main {
+                padding: 10px 5px;
+            }
+
+            footer {
+                gap: 15px;
+            }
+
+            footer h3 {
+                font-size: 1rem;
+            }
+
+            .dashboard-card {
+                padding: 15px;
+            }
+
+            .card-value {
+                font-size: 1.5rem;
+            }
+
+            .admin-header h1 {
+                font-size: 1.3rem;
+            }
+
+            .member-avatar {
+                width: 70px;
+                height: 70px;
+                font-size: 1.5rem;
+            }
+
+            .member-name {
+                font-size: 1.1rem;
+            }
+
+            .member-role {
+                font-size: 0.9rem;
+            }
+
+            form {
+                padding: 15px;
+            }
+
+            input, textarea, select {
+                padding: 8px;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            .stats-table th,
+            .stats-table td {
+                padding: 8px;
+            }
+        }
+
+        /* ===== TABLET SPECIFIC ===== */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            article {
+                width: calc(50% - 10px);
+            }
+        }
+
+        /* ===== DESKTOP SPECIFIC ===== */
+        @media (min-width: 1025px) {
+            article {
+                width: 380px;
+            }
+
+            main {
+                padding: 50px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== LOGIN PAGE ===== -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-box">
+                <div class="login-header">
+                    <h1>MANI</h1>
+                    <p>AEROSPACE Admin Portal</p>
+                </div>
+
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label for="username">Username or Email</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            placeholder="Enter your username"
+                            required
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="Enter your password"
+                            required
+                        />
+                    </div>
+
+                    <div class="remember-forgot">
+                        <label>
+                            <input type="checkbox" name="remember"> Remember me
+                        </label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                </form>
+
+                <div class="signup-link">
+                    <p>Don't have an account? <a href="#">Sign Up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ADMIN DASHBOARD ===== -->
+    <div id="adminPage" class="page">
+        <div class="admin-container">
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h3>MANI Admin</h3>
+                </div>
+                <ul class="sidebar-menu">
+                    <li><a href="#" class="menu-link active" data-section="dashboard" onclick="switchDashboard('dashboard', event)">
+                        <i class="fas fa-chart-line"></i> Dashboard
+                    </a></li>
+                    <li><a href="#" class="menu-link" data-section="projects" onclick="switchDashboard('projects', event)">
+                        <i class="fas fa-project-diagram"></i> Projects
+                    </a></li>
+                    <li><a href="#" class="menu-link" data-section="users" onclick="switchDashboard('users', event)">
+                        <i class="fas fa-users"></i> Users
+                    </a></li>
+                    <li><a href="#" class="menu-link" data-section="analytics" onclick="switchDashboard('analytics', event)">
+                        <i class="fas fa-chart-pie"></i> Analytics
+                    </a></li>
+                    <li><a href="#" class="menu-link" data-section="settings" onclick="switchDashboard('settings', event)">
+                        <i class="fas fa-cog"></i> Settings
+                    </a></li>
+                    <li><a href="#" class="menu-link" data-section="reports" onclick="switchDashboard('reports', event)">
+                        <i class="fas fa-file-alt"></i> Reports
+                    </a></li>
+                </ul>
+                <button class="logout-btn" onclick="handleLogout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </aside>
+
+            <!-- MAIN ADMIN CONTENT -->
+            <div class="admin-content">
+                <div class="admin-header">
+                    <h1 id="pageTitle"><i class="fas fa-chart-line"></i> Dashboard</h1>
+                    <div class="user-info">
+                        <div class="user-avatar">MK</div>
+                        <div>
+                            <p style="margin: 0; font-weight: bold;">Mani Kanta</p>
+                            <p style="margin: 0; font-size: 0.9rem; color: #a0a0b0;">Administrator</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DASHBOARD VIEW -->
+                <div id="dashboardView" class="dashboard-view">
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                            <div class="card-title">Active Projects</div>
+                            <div class="card-value">8</div>
+                            <div class="card-subtitle">3 fighter jet programs</div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-icon"><i class="fas fa-users"></i></div>
+                            <div class="card-title">Team Members</div>
+                            <div class="card-value">45</div>
+                            <div class="card-subtitle">Across all departments</div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-icon"><i class="fas fa-engine"></i></div>
+                            <div class="card-title">Engine Tests</div>
+                            <div class="card-value">67</div>
+                            <div class="card-subtitle">12 completed this month</div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-icon"><i class="fas fa-tasks"></i></div>
+                            <div class="card-title">Tasks Pending</div>
+                            <div class="card-value">23</div>
+                            <div class="card-subtitle">5 high priority</div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2><i class="fas fa-tasks"></i> Recent Activities</h2>
+                        <table class="stats-table">
+                            <thead>
+                                <tr>
+                                    <th>Project</th>
+                                    <th>Progress</th>
+                                    <th>Status</th>
+                                    <th>Last Update</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>5th Gen Fighter - Phase 1</strong></td>
+                                    <td>65%</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                    <td>2 hours ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hybrid Rocket Engine</strong></td>
+                                    <td>55%</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                    <td>4 hours ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Avionics System Integration</strong></td>
+                                    <td>80%</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                    <td>1 hour ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Liquid Engine LX-200</strong></td>
+                                    <td>40%</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                    <td>6 hours ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>6th Gen Research</strong></td>
+                                    <td>25%</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                    <td>8 hours ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- PROJECTS VIEW -->
+                <div id="projectsView" class="dashboard-view" style="display: none;">
+                    <div class="content-section">
+                        <h2><i class="fas fa-project-diagram"></i> Active Projects</h2>
+                        <table class="stats-table">
+                            <thead>
+                                <tr>
+                                    <th>Project Name</th>
+                                    <th>Category</th>
+                                    <th>Progress</th>
+                                    <th>Team Lead</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>5th Generation Fighter Jet</strong></td>
+                                    <td>Combat Aircraft</td>
+                                    <td>65%</td>
+                                    <td>Nangireddy Manikanta</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>6th Generation Development</strong></td>
+                                    <td>Combat Aircraft</td>
+                                    <td>25%</td>
+                                    <td>Bonam Chaitanya</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hybrid Rocket Engine</strong></td>
+                                    <td>Propulsion</td>
+                                    <td>55%</td>
+                                    <td>Dr. Tech Lead</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Advanced Avionics</strong></td>
+                                    <td>Systems</td>
+                                    <td>80%</td>
+                                    <td>T Satya Naga Dev</td>
+                                    <td><span class="status-badge status-active">Active</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- USERS VIEW -->
+                <div id="usersView" class="dashboard-view" style="display: none;">
+                    <div class="content-section">
+                        <h2><i class="fas fa-users"></i> Team Members</h2>
+                        <table class="stats-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Department</th>
+                                    <th>Role</th>
+                                    <th>Status</th>
+                                    <th>Last Active</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Nangireddy Manikanta</strong></td>
+                                    <td>Executive</td>
+                                    <td>Founder & CEO</td>
+                                    <td><span class="status-badge status-active">Online</span></td>
+                                    <td>Now</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Bonam Chaitanya</strong></td>
+                                    <td>R&D</td>
+                                    <td>Co-Founder & CTO</td>
+                                    <td><span class="status-badge status-active">Online</span></td>
+                                    <td>2 mins ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>T Satya Naga Dev</strong></td>
+                                    <td>Design & Engineering</td>
+                                    <td>CAD Design Engineer</td>
+                                    <td><span class="status-badge status-active">Online</span></td>
+                                    <td>3 mins ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dr. Tech Lead</strong></td>
+                                    <td>Propulsion</td>
+                                    <td>Senior Engineer</td>
+                                    <td><span class="status-badge status-active">Online</span></td>
+                                    <td>5 mins ago</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Systems Team</strong></td>
+                                    <td>Avionics</td>
+                                    <td>Team Lead</td>
+                                    <td><span class="status-badge status-inactive">Offline</span></td>
+                                    <td>30 mins ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ANALYTICS VIEW -->
+                <div id="analyticsView" class="dashboard-view" style="display: none;">
+                    <div class="content-section">
+                        <h2><i class="fas fa-chart-pie"></i> Analytics Overview</h2>
+                        <div class="dashboard-grid">
+                            <div class="dashboard-card">
+                                <div class="card-title">Total Development Hours</div>
+                                <div class="card-value">2,450</div>
+                                <div class="card-subtitle">+150 hours this week</div>
+                            </div>
+                            <div class="dashboard-card">
+                                <div class="card-title">Project Completion</div>
+                                <div class="card-value">61%</div>
+                                <div class="card-subtitle">Overall average</div>
+                            </div>
+                            <div class="dashboard-card">
+                                <div class="card-title">Team Efficiency</div>
+                                <div class="card-value">92%</div>
+                                <div class="card-subtitle">Above target</div>
+                            </div>
+                            <div class="dashboard-card">
+                                <div class="card-title">Budget Used</div>
+                                <div class="card-value">58%</div>
+                                <div class="card-subtitle">Of annual budget</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SETTINGS VIEW -->
+                <div id="settingsView" class="dashboard-view" style="display: none;">
+                    <div class="content-section">
+                        <h2><i class="fas fa-cog"></i> System Settings</h2>
+                        <form>
+                            <fieldset>
+                                <legend>General Settings</legend>
+                                <label>Company Name</label>
+                                <input type="text" value="MANI AEROSPACE" />
+                                
+                                <label>Email Address</label>
+                                <input type="email" value="manimarketgroup@gmail.com" />
+                                
+                                <label>Phone Number</label>
+                                <input type="tel" value="+1 (234) 567-890" />
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Notification Preferences</legend>
+                                <label><input type="checkbox" checked> Email notifications</label>
+                                <label><input type="checkbox" checked> Project updates</label>
+                                <label><input type="checkbox"> Weekly reports</label>
+                            </fieldset>
+
+                            <button type="submit" class="nav-btn">Save Settings</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- REPORTS VIEW -->
+                <div id="reportsView" class="dashboard-view" style="display: none;">
+                    <div class="content-section">
+                        <h2><i class="fas fa-file-alt"></i> Generated Reports</h2>
+                        <table class="stats-table">
+                            <thead>
+                                <tr>
+                                    <th>Report Name</th>
+                                    <th>Type</th>
+                                    <th>Generated</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Monthly Progress Report</strong></td>
+                                    <td>PDF</td>
+                                    <td>2026-03-08</td>
+                                    <td><span class="status-badge status-active">Ready</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Budget Analysis Q1</strong></td>
+                                    <td>Excel</td>
+                                    <td>2026-03-05</td>
+                                    <td><span class="status-badge status-active">Ready</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Team Performance Metrics</strong></td>
+                                    <td>PDF</td>
+                                    <td>2026-03-01</td>
+                                    <td><span class="status-badge status-active">Ready</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Technology Roadmap</strong></td>
+                                    <td>Document</td>
+                                    <td>2026-02-28</td>
+                                    <td><span class="status-badge status-active">Ready</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PUBLIC WEBSITE PAGE ===== -->
+    <div id="websitePage" class="page">
+        <!-- HEADER & NAVIGATION -->
+        <header>
+            <nav role="navigation" aria-label="Main Navigation">
+                <!-- LOGO WITH IMAGE (ORIGINAL) -->
+                <div class="logo-container">
+                    <img 
+                        src="https://via.placeholder.com/100x70/0f172a/06b6d4?text=MANI"
+                        alt="MANI AEROSPACE Logo"
+                        class="logo-img"
+                    />
+                    <div class="logo-text">
+                        MANI<br>
+                        <small>AEROSPACE</small>
+                    </div>
+                </div>
+
+                <!-- SEARCH SECTION -->
+                <div class="search-container" role="search">
+                    <input 
+                        type="search" 
+                        class="search-box" 
+                        id="searchInput"
+                        placeholder="Search sections..."
+                        aria-label="Search sections"
+                    />
+                </div>
+
+                <!-- NAVIGATION CONTROLS -->
+                <div class="nav-controls" aria-label="Navigation Controls">
+                    <button class="nav-btn admin-link" id="adminPortalBtn" onclick="goToLogin()" aria-label="Go to admin portal">
+                        <i class="fas fa-lock"></i> Admin
+                    </button>
+                    <button class="nav-btn" id="prevBtn" onclick="prevStep()" aria-label="Go to previous step">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <span class="step-indicator" aria-live="polite">
+                        <span id="currentStep">1</span>/<span id="totalSteps">3</span>
+                    </span>
+                    <button class="nav-btn" id="nextBtn" onclick="nextStep()" aria-label="Go to next step">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main id="mainContent" role="main" aria-label="Main Content">
+            <!-- Content will be generated by JavaScript -->
+        </main>
+
+        <!-- FOOTER -->
+        <footer role="contentinfo">
+            <section aria-labelledby="about-heading">
+                <h3 id="about-heading">About MANI AEROSPACE</h3>
+                <p>
+                    Subsidiary of <strong>MANI MARKET GROUP</strong>, 
+                    dedicated to developing next-generation aerospace technology.
+                </p>
+                <p>
+                    <address>
+                        MANI AEROSPACE HQ<br>
+                        Kuntinavalasa, 535580<br>
+                        Email: <a href="mailto:manimarketgroup@gmail.com">manimarketgroup@gmail.com</a><br>
+                        Phone: <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </address>
+                </p>
+            </section>
+
+            <section aria-labelledby="mission-heading">
+                <h3 id="mission-heading">Our Mission</h3>
+                <ul>
+                    <li>Develop 5th & 6th Generation Fighter Jets</li>
+                    <li>Advanced Rocket Engine Research</li>
+                    <li>Hybrid & Liquid Propulsion Systems</li>
+                    <li>Defense & Space Innovation</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="leaders-heading">
+                <h3 id="leaders-heading">Leadership</h3>
+                <dl>
+                    <dt>Founder</dt>
+                    <dd>Nangireddy Manikanta</dd>
+                    
+                    <dt>Co-Founder</dt>
+                    <dd>Bonam Chaitanya</dd>
+
+                    <dt>CAD Design Engineer</dt>
+                    <dd>T Satya Naga Dev</dd>
+                </dl>
+            </section>
+
+            <section aria-labelledby="quick-links-heading">
+                <h3 id="quick-links-heading">Quick Links</h3>
+                <nav aria-label="Footer Navigation">
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#mission">Mission</a></li>
+                        <li><a href="#rnd">R&D Programs</a></li>
+                        <li><a href="#fighters">Fighter Jets</a></li>
+                        <li><a href="#propulsion">Propulsion</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 <strong>MANI AEROSPACE</strong> | Man And Nature Innovation | 
+                    Parent Company: <strong>MANI MARKET GROUP</strong>
+                </p>
+                <p>
+                    <small>All rights reserved. | Privacy Policy | Terms of Service | Contact Us</small>
+                </p>
+                <p style="margin-top: 15px;">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ===== PAGE NAVIGATION =====
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+        }
+
+        function goToLogin() {
+            showPage('loginPage');
+        }
+
+        function goToAdmin() {
+            showPage('adminPage');
+        }
+
+        function goToWebsite() {
+            showPage('websitePage');
+        }
+
+        // ===== LOGIN FUNCTIONALITY =====
+        function handleLogin(event) {
+            event.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            if (username && password) {
+                localStorage.setItem('loggedInUser', username);
+                goToAdmin();
+                document.getElementById('loginForm').reset();
+            } else {
+                alert('Please fill in all fields');
+            }
+        }
+
+        function handleLogout() {
+            localStorage.removeItem('loggedInUser');
+            showPage('websitePage');
+        }
+
+        // ===== DASHBOARD NAVIGATION =====
+        function switchDashboard(section, event) {
+            event.preventDefault();
+            
+            document.querySelectorAll('.sidebar-menu .menu-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            event.currentTarget.classList.add('active');
+
+            document.querySelectorAll('.dashboard-view').forEach(view => {
+                view.style.display = 'none';
+            });
+
+            const viewId = section + 'View';
+            const view = document.getElementById(viewId);
+            if (view) {
+                view.style.display = 'block';
+            }
+
+            const titles = {
+                dashboard: '<i class="fas fa-chart-line"></i> Dashboard',
+                projects: '<i class="fas fa-project-diagram"></i> Projects',
+                users: '<i class="fas fa-users"></i> Team Members',
+                analytics: '<i class="fas fa-chart-pie"></i> Analytics',
+                settings: '<i class="fas fa-cog"></i> Settings',
+                reports: '<i class="fas fa-file-alt"></i> Reports'
+            };
+            document.getElementById('pageTitle').innerHTML = titles[section] || 'Dashboard';
+        }
+
+        // ===== WEBSITE NAVIGATION (Original Functionality) =====
+        const sections = [
+            {
+                id: "company",
+                title: "MANI AEROSPACE",
+                icon: "fas fa-building",
+                content: `
+                    <article>
+                        <h3>Company Overview</h3>
+                        <p><strong>Parent Company:</strong> MANI MARKET GROUP</p>
+                        <p><strong>MANI</strong> - <em>Man And Nature Innovation</em></p>
+                        
+                        <div class="info-box">
+                            <p><strong>Vision:</strong> Leading the future of aerospace technology with focus on fighter jets and advanced propulsion systems.</p>
+                        </div>
+
+                        <h4>Key Focus Areas</h4>
+                        <ul>
+                            <li>5th Generation Fighter Jets</li>
+                            <li>6th Generation Fighter Aircraft</li>
+                            <li>Advanced Rocket Engines</li>
+                            <li>Aerospace Innovation</li>
+                        </ul>
+
+                        <figure>
+                            <p style="font-size: 3rem; margin: 20px 0;">🚀 ✈️ 🛸</p>
+                            <figcaption>Aerospace Innovation Symbols</figcaption>
+                        </figure>
+                    </article>
+                `
+            },
+            {
+                id: "mission",
+                title: "Mission & Vision",
+                icon: "fas fa-bullseye",
+                content: `
+                    <article>
+                        <h3>Strategic Mission</h3>
+                        
+                        <h4><i class="fas fa-target"></i> Primary Goal</h4>
+                        <div class="info-box">
+                            <p><strong>Develop 5th and 6th generation fighter jets before 2030</strong></p>
+                            <p>Cutting-edge defense technology and air superiority capabilities</p>
+                        </div>
+
+                        <h4><i class="fas fa-rocket"></i> R&D Focus</h4>
+                        <div class="success-box">
+                            <p><strong>Advanced Rocket Engines</strong></p>
+                            <ul>
+                                <li>Hybrid propulsion systems</li>
+                                <li>Liquid rocket engines</li>
+                                <li>Next-generation propulsion</li>
+                            </ul>
+                        </div>
+
+                        <h4>Technology Tags</h4>
+                        <div>
+                            <span class="badge">Fighter Jets</span>
+                            <span class="badge">Rocket Engines</span>
+                            <span class="badge">Propulsion</span>
+                            <span class="badge">Defense Tech</span>
+                            <span class="badge">Innovation</span>
+                        </div>
+
+                        <details>
+                            <summary>Timeline & Milestones</summary>
+                            <p><strong>2026-2027:</strong> Prototype Development</p>
+                            <p><strong>2028-2029:</strong> Testing & Validation</p>
+                            <p><strong>2029-2030:</strong> Production Ready</p>
+                        </details>
+                    </article>
+                `
+            },
+            {
+                id: "rnd",
+                title: "R&D Programs",
+                icon: "fas fa-flask",
+                content: `
+                    <article>
+                        <h3>Research & Development</h3>
+                        
+                        <h4>Core Technology Areas</h4>
+                        <ul>
+                            <li><strong>Hybrid Rocket Engines:</strong> Safe, efficient, reusable</li>
+                            <li><strong>Liquid Rocket Engines:</strong> High performance, throttleable</li>
+                            <li><strong>Aerodynamics:</strong> Advanced airframe design</li>
+                            <li><strong>Avionics:</strong> Next-gen flight systems</li>
+                        </ul>
+
+                        <h4>Development Status</h4>
+                        <label>Hybrid Engine Development</label>
+                        <progress value="65" max="100" aria-label="Hybrid engine development 65% complete"></progress>
+
+                        <label>Liquid Engine Development</label>
+                        <progress value="55" max="100" aria-label="Liquid engine development 55% complete"></progress>
+
+                        <label>Airframe Design</label>
+                        <progress value="80" max="100" aria-label="Airframe design 80% complete"></progress>
+
+                        <h4>Innovation Categories</h4>
+                        <div>
+                            <span class="tag">Propulsion</span>
+                            <span class="tag">Materials</span>
+                            <span class="tag">Aerodynamics</span>
+                            <span class="tag">Avionics</span>
+                            <span class="tag">Integration</span>
+                        </div>
+                    </article>
+                `
+            },
+            {
+                id: "fighters",
+                title: "Fighter Jet Program",
+                icon: "fas fa-fighter-jet",
+                content: `
+                    <article>
+                        <h3>5th & 6th Generation Fighters</h3>
+                        
+                        <h4>5th Generation Capabilities</h4>
+                        <div class="info-box">
+                            <ul>
+                                <li>Stealth technology integration</li>
+                                <li>Advanced radar systems (AESA)</li>
+                                <li>Multi-role combat capabilities</li>
+                                <li>Network-centric warfare</li>
+                                <li>Supersonic performance</li>
+                            </ul>
+                        </div>
+
+                        <h4>6th Generation Roadmap</h4>
+                        <div class="success-box">
+                            <ul>
+                                <li>AI/ML integration</li>
+                                <li>Hypersonic capability</li>
+                                <li>Directed energy weapons</li>
+                                <li>Advanced propulsion</li>
+                                <li>Autonomous systems</li>
+                            </ul>
+                        </div>
+
+                        <h4>Specifications Comparison</h4>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Feature</th>
+                                    <th>5th Gen</th>
+                                    <th>6th Gen</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Max Speed</td>
+                                    <td>Mach 2.0</td>
+                                    <td>Mach 3.5+</td>
+                                </tr>
+                                <tr>
+                                    <td>AI System</td>
+                                    <td>Assisted</td>
+                                    <td>Autonomous</td>
+                                </tr>
+                                <tr>
+                                    <td>Range</td>
+                                    <td>1,500 nm</td>
+                                    <td>2,500 nm</td>
+                                </tr>
+                                <tr>
+                                    <td>Stealth</td>
+                                    <td>Low Observable</td>
+                                    <td>Signature Mgmt</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <blockquote>
+                            "The future of aerial combat lies in next-generation technology and innovation."
+                            <br><cite>— MANI Aerospace</cite>
+                        </blockquote>
+                    </article>
+                `
+            },
+            {
+                id: "propulsion",
+                title: "Propulsion Systems",
+                icon: "fas fa-fan",
+                content: `
+                    <article>
+                        <h3>Advanced Propulsion Technology</h3>
+                        
+                        <h4>Hybrid Rocket Engines</h4>
+                        <div class="info-box">
+                            <p><strong>Advantages:</strong></p>
+                            <ul>
+                                <li>Higher safety profile than solids</li>
+                                <li>Better performance</li>
+                                <li>Reusable components</li>
+                                <li>Cost-effective production</li>
+                                <li>Throttle capability</li>
+                            </ul>
+                        </div>
+
+                        <h4>Liquid Rocket Engines</h4>
+                        <div class="success-box">
+                            <p><strong>Key Benefits:</strong></p>
+                            <ul>
+                                <li>Highest specific impulse</li>
+                                <li>Excellent throttling control</li>
+                                <li>Optimized performance</li>
+                                <li>Mature technology</li>
+                                <li>Scalable design</li>
+                            </ul>
+                        </div>
+
+                        <h4>Engine Components</h4>
+                        <dl>
+                            <dt>Combustion Chamber</dt>
+                            <dd>High-temperature tolerance, stress-resistant materials</dd>
+                            
+                            <dt>Nozzle Assembly</dt>
+                            <dd>Optimized expansion ratio, ablative cooling</dd>
+                            
+                            <dt>Turbopump</dt>
+                            <dd>High-speed propellant delivery system</dd>
+                            
+                            <dt>Injector Plate</dt>
+                            <dd>Propellant mixing and combustion optimization</dd>
+                        </dl>
+
+                        <h4>Current Projects</h4>
+                        <ul>
+                            <li><mark>Hybrid Engine Mark-I</mark> - Development Phase</li>
+                            <li><mark>Liquid Engine LX-200</mark> - Testing Phase</li>
+                            <li><mark>Advanced Nozzle Design</mark> - Research Phase</li>
+                        </ul>
+                    </article>
+                `
+            },
+            {
+                id: "founders",
+                title: "Leadership Team",
+                icon: "fas fa-users",
+                content: `
+                    <article>
+                        <h3>Visionary Leadership</h3>
+                        
+                        <h4>Founder & CEO</h4>
+                        <div class="member-card">
+                            <div class="member-avatar" style="background: linear-gradient(135deg, #06b6d4, #a78bfa);">NM</div>
+                            <div class="member-name">Nangireddy Manikanta</div>
+                            <div class="member-role">Founder & Chief Executive Officer</div>
+                            <div class="member-info">
+                                <p><strong>Education:</strong> Aeronautical Engineering (Parul University)</p>
+                                <p><strong>Expertise:</strong> Aerospace Engineering, Technology Strategy</p>
+                                <p><strong>Vision:</strong> Leading towards next-generation defense technology</p>
+                            </div>
+                        </div>
+
+                        <h4>Co-Founder & CTO</h4>
+                        <div class="member-card">
+                            <div class="member-avatar" style="background: linear-gradient(135deg, #a78bfa, #06b6d4);">BC</div>
+                            <div class="member-name">Bonam Chaitanya</div>
+                            <div class="member-role">Co-Founder & Chief Technology Officer</div>
+                            <div class="member-info">
+                                <p><strong>Education:</strong> Aeronautical Engineering (Parul University)</p>
+                                <p><strong>Expertise:</strong> Propulsion Systems, R&D Innovation</p>
+                                <p><strong>Mission:</strong> Driving technological excellence</p>
+                            </div>
+                        </div>
+
+                        <h4>CAD Design Engineer</h4>
+                        <div class="member-card">
+                            <div class="member-avatar" style="background: linear-gradient(135deg, #22c55e, #06b6d4);">TS</div>
+                            <div class="member-name">T Satya Naga Dev</div>
+                            <div class="member-role">CAD Design Engineer</div>
+                            <div class="member-info">
+                                <p><strong>Specialization:</strong> 3D CAD Modeling & Design</p>
+                                <p><strong>Expertise:</strong> Aircraft Design, Aerodynamic Optimization</p>
+                                <p><strong>Focus:</strong> Advanced aircraft configuration and component design</p>
+                            </div>
+                        </div>
+
+                        <div class="warning-box">
+                            <h5><i class="fas fa-info-circle"></i> Company Mission</h5>
+                            <p><strong>MANI - Man And Nature Innovation</strong></p>
+                            <p>Committed to developing world-class aerospace technology with visionary leadership and innovative engineering excellence.</p>
+                        </div>
+
+                        <form aria-label="Contact Form">
+                            <fieldset>
+                                <legend>Contact Leadership</legend>
+                                
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your Name">
+                                
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Message Subject">
+                                
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" placeholder="Your message..."></textarea>
+                                
+                                <button type="submit" aria-label="Send Message">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </fieldset>
+                        </form>
+                    </article>
+                `
+            }
+        ];
+
+        const navSteps = [
+            ["company", "mission"],
+            ["rnd", "fighters"],
+            ["propulsion", "founders"]
+        ];
+
+        let currentStep = 0;
+        let currentSearch = "";
+
+        function nextStep() {
+            if (currentStep < navSteps.length - 1) {
+                currentStep++;
+                updateDisplay();
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 0) {
+                currentStep--;
+                updateDisplay();
+            }
+        }
+
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                currentSearch = e.target.value.trim().toLowerCase();
+                updateDisplay();
+            });
+        }
+
+        function getFilteredSections() {
+            if (currentSearch) {
+                return sections.filter(s =>
+                    s.title.toLowerCase().startsWith(currentSearch) ||
+                    s.id.toLowerCase().startsWith(currentSearch) ||
+                    s.title.toLowerCase().includes(currentSearch) ||
+                    s.content.toLowerCase().includes(currentSearch)
+                );
+            } else {
+                return sections.filter(s => navSteps[currentStep].includes(s.id));
+            }
+        }
+
+        function updateDisplay() {
+            const filtered = getFilteredSections();
+            const mainContent = document.getElementById('mainContent');
+            
+            if (!mainContent) return;
+
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            if (prevBtn) prevBtn.disabled = currentStep === 0;
+            if (nextBtn) nextBtn.disabled = currentStep === navSteps.length - 1;
+            
+            const currentStepEl = document.getElementById('currentStep');
+            if (currentStepEl) currentStepEl.textContent = currentStep + 1;
+
+            if (filtered.length === 0) {
+                mainContent.innerHTML = `
+                    <div class="no-results" role="status" aria-live="polite">
+                        <h2><i class="fas fa-search"></i> No Results</h2>
+                        <p>Try: Mission, Fighter, Engine, Founder, Propulsion</p>
+                    </div>
+                `;
+            } else {
+                mainContent.innerHTML = filtered.map(sec => `
+                    <section id="${sec.id}" role="region" aria-labelledby="${sec.id}-title">
+                        <article>
+                            <header>
+                                <h2 id="${sec.id}-title">
+                                    <i class="${sec.icon}"></i> ${sec.title}
+                                </h2>
+                            </header>
+                            ${sec.content}
+                        </article>
+                    </section>
+                `).join('');
+            }
+
+            if (mainContent) {
+                mainContent.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const totalStepsEl = document.getElementById('totalSteps');
+            if (totalStepsEl) totalStepsEl.textContent = navSteps.length;
+            
+            goToWebsite();
+            updateDisplay();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') nextStep();
+            if (e.key === 'ArrowLeft') prevStep();
+        });
+    </script>
+</body>
+</html>
